@@ -1,0 +1,60 @@
+@'
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Sovereignty Index | Lucy Jong'a</title>
+  <meta name="description" content="Tracking whether African nations are becoming co-architects of the AI era, or a consumer market for it - an index by Lucy Jong'a." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <p class="eyebrow">An index by Lucy Jong'a</p>
+    <h1>The Sovereignty Index</h1>
+    <p class="subhead">
+      Tracking whether African nations are becoming co-architects of the AI era,
+      or just a consumer market for it - scored across data governance, local
+      capacity building, and foreign-firm accountability.
+    </p>
+  </header>
+
+  <main>
+    <section class="kpi-row" id="kpi-row" aria-label="Summary statistics"></section>
+
+    <section class="grid" id="country-grid" aria-label="Country scorecards"></section>
+
+    <section class="methodology">
+      <h2>Methodology</h2>
+      <p>
+        Each country is scored 0-3 across three pillars, based on published
+        national AI strategies, data protection laws, and public policy statements:
+      </p>
+      <ul>
+        <li><strong>Data governance</strong> - legal protections and rules on how domestic data is collected, stored, and exported.</li>
+        <li><strong>Local capacity building</strong> - investment in local AI training facilities, research institutions, and skills programs.</li>
+        <li><strong>Foreign-firm accountability</strong> - requirements for foreign AI companies to partner with, employ, or share value with local institutions.</li>
+      </ul>
+      <p>
+        Every score is sourced to a primary document and carries a confidence
+        level: <strong>high</strong> (well-evidenced by an enacted law or a
+        documented enforcement action) or <strong>review</strong> (a judgment
+        call worth a domain expert's scrutiny).
+      </p>
+      <p class="disclaimer">
+        Last research pass: July 2026. Several of the underlying policies
+        (Nigeria's NAIS, South Africa's AI Policy, Egypt's AI Law) are still in
+        draft or transition, and scores here should be revisited as they finalize.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>The Sovereignty Index - an open tracker of Africa's AI &amp; data policy landscape, curated by Lucy Jong'a.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+'@ | Set-Content -Path index.html -Encoding UTF8
